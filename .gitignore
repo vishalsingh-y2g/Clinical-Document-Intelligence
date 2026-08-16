@@ -1,0 +1,21 @@
+# Secrets
+.env
+
+# Environments
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.pyc
+
+# Generated test documents (44 MB, rebuilt with build_testset.py)
+testset/
+
+# Assignment brief - not ours to publish
+POC_Clinical_Document_Intelligence_Hub.docx
+
+.DS_Store
+*.log
+
+*.ppt
+

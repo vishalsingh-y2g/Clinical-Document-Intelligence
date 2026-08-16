@@ -1,0 +1,110 @@
+Section,Item,Value,Detail,Confidence,Source document
+Patient,Name,Margaret Ellen Whitfield,,,
+Patient,MRN,SYN-100482,,,
+Patient,Documents reviewed,4,"A1_intake_form.pdf, A2_physician_note.pdf, A3_lab_report.pdf, A4_discharge_summary.pdf",,
+Triage,Risk level,HIGH,,,
+Triage,Route to,Cardiology post-discharge transition-of-care clinic (with same-day clinical pharmacist medication-safety review); copy to primary care for the 1-week visit,,,
+Triage,Recommended action,"Same-day clinician review of the post-PCI discharge package. Priority items: (1) confirm the 1-week cardiology/primary care and 2-week endocrinology appointments are actually booked and the patient has them; (2) pharmacist review of metformin 500 mg BID started with creatinine 1.3 mg/dL four days after iodinated-contrast PCI — verify a post-procedure renal panel and recheck creatinine/eGFR before continuing; (3) order repeat CBC within the next few days given Hgb 10.2 g/dL on newly started aspirin + ticagrelor, and document a plan to work up the anemia; (4) reconcile the demographic conflict (DOB 03/14/1958 / age 68 on intake vs '58-year-old' in the physician note) since age drives risk scores and renal dosing; (5) confirm an echocardiogram/LVEF was obtained given BNP 310 pg/mL, and propagate the intake allergy status (NKDA) into the discharge medication record.",,,
+Triage,Requires human review,yes,,,
+Triage,Rationale,"This is a 68-year-old woman (age conflicting in the record) who presented 07/22/2026 with classic crushing substernal chest pain radiating to the left arm, diaphoresis and dyspnea, triaged ESI 2, with troponin I 2.8 ng/mL, CK-MB 18.4 ng/mL and ST depression V3–V6 — a confirmed NSTEMI. She was appropriately managed with DAPT and heparin and underwent PCI with a drug-eluting stent to the LAD on hospital day 2, then discharged 07/26 on a reasonable secondary-prevention regimen. The acute coronary event itself is treated and closed, so this is not a minutes-matter CRITICAL chart. What makes it HIGH rather than routine is the post-discharge medication-safety picture, which reads as internally inconsistent. She left on 12 months of aspirin plus ticagrelor with a hemoglobin of 10.2 g/dL that was never rechecked or explained, and she was started on metformin with a creatinine of 1.3 mg/dL four days after a contrast load, with no post-procedure renal function anywhere in the record. Either of those alone would warrant a call; together, in a patient whose age is documented two different ways, they need a clinician and a pharmacist looking at the chart today rather than at a 1-week visit that has not been confirmed as booked. Layered on top are a BNP of 310 with an LAD infarct and no echo or LVEF documented, LDL 165 far off post-MI target, and a brand-new diabetes diagnosis (HbA1c 7.8%) whose entire management plan depends on follow-up appointments that exist in the record only as recommendations. The clinical trajectory is genuinely favorable — successful revascularization, sensible discharge regimen, appropriate referrals identified — but the safety monitoring that regimen assumes is not documented as having been set up.",,,
+Red flag,"Anemia (Hemoglobin 10.2 g/dL, ref 12.0–15.5) in a patient discharged on dual antiplatelet therapy (aspirin 81 mg + ticagrelor 90 mg BID for 12 months) after drug-eluting stent placement",HIGH,"Baseline anemia is both a marker of possible occult bleeding and a strong predictor of major bleeding on DAPT. There is no repeat hemoglobin after the admission lab, no documented source workup, and no bleeding-precaution or monitoring plan in the discharge summary — yet ticagrelor cannot simply be stopped 4 days after a DES without stent-thrombosis risk. This needs an active monitoring plan now, not at a future visit.",,"A3_lab_report.pdf, A4_discharge_summary.pdf"
+Red flag,"Metformin 500 mg BID newly started with creatinine 1.3 mg/dL (elevated) four days after iodinated contrast exposure for PCI, with no post-procedure renal function documented",HIGH,"In a woman of this age an admission creatinine of 1.3 suggests eGFR in the 40s. Contrast-associated AKI after catheterization can push renal function lower, and metformin in that setting raises lactic-acidosis risk. No post-catheterization creatinine appears anywhere in the record, so the drug was started without a current renal number to dose against.",,"A3_lab_report.pdf, A4_discharge_summary.pdf"
+Red flag,"Elevated BNP 310 pg/mL (ref <100) during an anterior-territory NSTEMI treated with LAD stenting, with no echocardiogram or ejection fraction anywhere in the record",MODERATE,"BNP elevation with an LAD-territory infarct raises concern for LV systolic dysfunction. Discharge medications include metoprolol and lisinopril but no documented LVEF means no one can judge whether guideline heart-failure therapy is adequate or whether device/ICD risk stratification is needed. Absence of the echo is a substantive gap, not a clerical one.",,"A3_lab_report.pdf, A4_discharge_summary.pdf"
+Red flag,"Internal demographic conflict: intake records DOB 03/14/1958 and describes a 68-year-old with a 30 pack-year smoking history, while the cardiology note describes a '58-year-old female'; DOB is missing from all three subsequent documents",MODERATE,"A 10-year age discrepancy changes GRACE/CRUSADE risk scoring, expected renal clearance, and bleeding-risk estimates in a patient already flagged for anemia and elevated creatinine. It also creates an identity-verification problem for the transition-of-care handoff.",,"A1_intake_form.pdf, A2_physician_note.pdf, A3_lab_report.pdf, A4_discharge_summary.pdf"
+Red flag,"Newly diagnosed type 2 diabetes (fasting glucose 210 mg/dL, HbA1c 7.8%) plus uncontrolled hyperlipidemia (LDL 165 mg/dL, triglycerides 190 mg/dL) in a patient 4 days post-MI",MODERATE,"Two previously unrecognised major atherosclerotic risk factors were uncovered during this admission. LDL 165 is far above the <70 (ideally <55) target after an acute coronary event; atorvastatin was raised to 80 mg but no repeat lipid panel or LDL-target checkpoint is documented, and the diabetes diagnosis rests on an endocrinology visit that is only listed as a plan.",,"A3_lab_report.pdf, A4_discharge_summary.pdf"
+Red flag,Unexplained leukocytosis (WBC 11.8 K/uL) at presentation with no documented interpretation or resolution,MODERATE,"Most likely a stress/infarct-related response, but nothing in the record confirms it resolved or excludes an infectious contributor before discharge on a heavy antithrombotic regimen. Low-cost to close out, but currently a loose end.",,A3_lab_report.pdf
+Care gap,Serial troponins q6h and repeat EKG were ordered in the cardiology note; no serial troponin values or repeat EKG results appear in any document.,,,,
+Care gap,"No post-PCI renal panel or repeat creatinine after contrast exposure, despite an admission creatinine of 1.3 mg/dL and new metformin.",,,,
+Care gap,"No repeat CBC/hemoglobin after Hgb 10.2 g/dL, and no documented anemia etiology workup (iron studies, occult blood) despite starting DAPT.",,,,
+Care gap,No echocardiogram or documented LVEF anywhere in the record despite BNP 310 pg/mL and LAD-territory infarct.,,,,
+Care gap,"Allergy status recorded only on the ED intake form (NKDA); the physician note, lab report, and discharge summary all leave allergies blank, so the discharge medication list was generated without allergy documentation attached.",,,,
+Care gap,Date of birth absent from three of four documents and contradicted by the physician note's stated age — blocks reliable age-based dosing and risk scoring.,,,,
+Care gap,"Follow-up appointments (cardiology 1 week, endocrinology 2 weeks, primary care 1 week) are listed as recommendations with no evidence of confirmed dates, times, or patient acknowledgment.",,,,
+Care gap,Cardiac rehabilitation described as 'referral placed' with no enrollment confirmation or program contact.,,,,
+Care gap,No documented target LDL or scheduled repeat lipid panel after the atorvastatin increase to 80 mg.,,,,
+Care gap,Intake form missing insurance provider/ID and has an illegible emergency contact phone — both impede scheduling the time-sensitive 1-week follow-ups and reaching the patient if labs return abnormal.,,,,
+Care gap,"Home glucose monitoring instructed twice daily but no glycemic targets, hypoglycemia instructions, or who reviews the readings before the 2-week endocrinology visit.",,,,
+Extracted field,Patient name,Margaret Ellen Whitfield,Patient Name Margaret Ellen Whitfield,95%,A1_intake_form.pdf
+Extracted field,Date of birth,03/14/1958,Date of Birth 03/14/1958,95%,A1_intake_form.pdf
+Extracted field,MRN,SYN-100482,MRN SYN-100482,95%,A1_intake_form.pdf
+Extracted field,Sex,Female,Sex Female,95%,A1_intake_form.pdf
+Extracted field,Chief complaint,"Crushing substernal chest pain radiating to left arm, onset ~45 minutes ago; associated shortness of breath and diaphoresis.","Chief Complaint Crushing substernal chest pain radiating to left arm, onset ~45 minutes ago; associated shortness of breath and diaphoresis.",95%,A1_intake_form.pdf
+Extracted field,Allergies,NKDA (no known drug allergies),Allergies NKDA (no known drug allergies),95%,A1_intake_form.pdf
+Medication,Lisinopril,10mg daily,continued,,A1_intake_form.pdf
+Medication,Atorvastatin,20mg daily,continued,,A1_intake_form.pdf
+Data quality,Insurance Provider / ID,MISSING,Field present on the document but left blank,,A1_intake_form.pdf
+Data quality,Emergency Contact Phone,MISSING,Field present on the document but left blank,,A1_intake_form.pdf
+Data quality,authoring_clinician,MISSING,Field present on the document but left blank,,A1_intake_form.pdf
+Data quality,Emergency Contact Phone,ILLEGIBLE,Present but not readable,,A1_intake_form.pdf
+Extracted field,Patient name,Margaret Ellen Whitfield,Patient Name Margaret Ellen Whitfield,99%,A2_physician_note.pdf
+Extracted field,Date of birth,[missing],,0%,A2_physician_note.pdf
+Extracted field,MRN,SYN-100482,MRN SYN-100482,99%,A2_physician_note.pdf
+Extracted field,Sex,female,58-year-old female,99%,A2_physician_note.pdf
+Extracted field,Chief complaint,"acute-onset substernal chest pressure radiating to the left arm, associated with diaphoresis and dyspnea","presenting with acute-onset substernal chest pressure radiating to the left arm, associated with diaphoresis and dyspnea",99%,A2_physician_note.pdf
+Extracted field,Allergies,[missing],,0%,A2_physician_note.pdf
+Lab,Troponin I (initial),2.8 ng/mL,HIGH · ref n/a · Elevated troponin indicates myocardial necrosis consistent with acute myocardial infarction,99%,A2_physician_note.pdf
+Medication,Aspirin,325mg loading dose,new · Part of dual antiplatelet therapy for NSTEMI,,A2_physician_note.pdf
+Medication,Ticagrelor,loading dose,new · Part of dual antiplatelet therapy for NSTEMI,,A2_physician_note.pdf
+Medication,Heparin,drip,new · Per ACS protocol,,A2_physician_note.pdf
+Diagnosis,Non-ST elevation myocardial infarction (NSTEMI),admission,I21.02,,A2_physician_note.pdf
+Diagnosis,Hypertension,history,I10,,A2_physician_note.pdf
+Diagnosis,Hyperlipidemia,history,E78.5,,A2_physician_note.pdf
+Diagnosis,Unstable angina,working,I20.0,,A2_physician_note.pdf
+Follow-up,Admit to telemetry / cardiac care unit,,,,A2_physician_note.pdf
+Follow-up,Start dual antiplatelet therapy (aspirin 325mg + ticagrelor loading dose),,,,A2_physician_note.pdf
+Follow-up,Initiate heparin drip per ACS protocol,,,,A2_physician_note.pdf
+Follow-up,Cardiac catheterization within 24 hours,,,,A2_physician_note.pdf
+Follow-up,"Serial troponins q6h, repeat EKG",,,,A2_physician_note.pdf
+Follow-up,Cardiology and dietitian consults,,,,A2_physician_note.pdf
+Data quality,date_of_birth,MISSING,Field present on the document but left blank,,A2_physician_note.pdf
+Data quality,allergies,MISSING,Field present on the document but left blank,,A2_physician_note.pdf
+Extracted field,Patient name,Margaret Ellen Whitfield,Patient Name Margaret Ellen Whitfield,95%,A3_lab_report.pdf
+Extracted field,Date of birth,[missing],,0%,A3_lab_report.pdf
+Extracted field,MRN,SYN-100482,MRN SYN-100482,95%,A3_lab_report.pdf
+Extracted field,Sex,[missing],,0%,A3_lab_report.pdf
+Extracted field,Chief complaint,[missing],,0%,A3_lab_report.pdf
+Extracted field,Allergies,[missing],,0%,A3_lab_report.pdf
+Lab,Troponin I,2.8 ng/mL,HIGH · ref 0.00 - 0.04 ng/mL · Elevated troponin indicates myocardial injury or acute coronary syndrome and warrants urgent cardiac evaluation.,95%,A3_lab_report.pdf
+Lab,CK-MB,18.4 ng/mL,HIGH · ref 0.0 - 4.3 ng/mL · Elevated CK-MB is consistent with acute myocardial infarction and supports urgent cardiology assessment.,95%,A3_lab_report.pdf
+Lab,BNP,310 pg/mL,HIGH · ref < 100 pg/mL · Elevated BNP suggests heart failure or acute decompensation requiring prompt evaluation.,95%,A3_lab_report.pdf
+Lab,Glucose,210 mg/dL,"HIGH · ref 70 - 99 mg/dL · Elevated fasting glucose indicates hyperglycemia, consistent with uncontrolled diabetes or acute stress response.",95%,A3_lab_report.pdf
+Lab,Sodium,138 mmol/L,NORMAL · ref 136 - 145 mmol/L,95%,A3_lab_report.pdf
+Lab,Potassium,4.1 mmol/L,NORMAL · ref 3.5 - 5.1 mmol/L,95%,A3_lab_report.pdf
+Lab,Creatinine,1.3 mg/dL,"HIGH · ref 0.6 - 1.2 mg/dL · Mildly elevated creatinine suggests reduced renal function, relevant for medication dosing and cardiac risk assessment.",95%,A3_lab_report.pdf
+Lab,Hemoglobin,10.2 g/dL,LOW · ref 12.0 - 15.5 g/dL · Anemia may contribute to reduced oxygen delivery and exacerbate cardiac symptoms.,95%,A3_lab_report.pdf
+Lab,WBC,11.8 K/uL,HIGH · ref 4.5 - 11.0 K/uL · Elevated white blood cell count suggests infection or inflammatory process.,95%,A3_lab_report.pdf
+Lab,Platelets,245 K/uL,NORMAL · ref 150 - 400 K/uL,95%,A3_lab_report.pdf
+Lab,LDL Cholesterol,165 mg/dL,HIGH · ref < 100 mg/dL · Elevated LDL cholesterol increases cardiovascular risk and requires intensified lipid-lowering therapy.,95%,A3_lab_report.pdf
+Lab,HDL Cholesterol,42 mg/dL,NORMAL · ref > 40 mg/dL,95%,A3_lab_report.pdf
+Lab,Triglycerides,190 mg/dL,HIGH · ref < 150 mg/dL · Elevated triglycerides contribute to atherosclerotic risk and may indicate metabolic dysfunction.,95%,A3_lab_report.pdf
+Data quality,date_of_birth,MISSING,Field present on the document but left blank,,A3_lab_report.pdf
+Data quality,sex,MISSING,Field present on the document but left blank,,A3_lab_report.pdf
+Data quality,chief_complaint,MISSING,Field present on the document but left blank,,A3_lab_report.pdf
+Data quality,allergies,MISSING,Field present on the document but left blank,,A3_lab_report.pdf
+Extracted field,Patient name,Margaret Ellen Whitfield,Patient Name Margaret Ellen Whitfield,95%,A4_discharge_summary.pdf
+Extracted field,Date of birth,[missing],,0%,A4_discharge_summary.pdf
+Extracted field,MRN,SYN-100482,MRN SYN-100482,95%,A4_discharge_summary.pdf
+Extracted field,Sex,[missing],,0%,A4_discharge_summary.pdf
+Extracted field,Chief complaint,acute substernal chest pain,Ms. Whitfield presented to the Emergency Department with acute substernal chest pain,95%,A4_discharge_summary.pdf
+Extracted field,Allergies,[missing],,0%,A4_discharge_summary.pdf
+Lab,Fasting glucose,210 mg/dL,HIGH · ref n/a · Elevated fasting glucose consistent with newly diagnosed type 2 diabetes mellitus,95%,A4_discharge_summary.pdf
+Lab,HbA1c,7.8 %,HIGH · ref n/a · Elevated HbA1c confirms new diagnosis of type 2 diabetes,95%,A4_discharge_summary.pdf
+Lab,LDL,165 mg/dL,HIGH · ref n/a · Elevated LDL cholesterol in setting of acute myocardial infarction; atorvastatin dose increased,95%,A4_discharge_summary.pdf
+Medication,Aspirin,81 mg Daily,new · Indefinite,,A4_discharge_summary.pdf
+Medication,Ticagrelor,90 mg Twice daily,new · Continue 12 months post-PCI,,A4_discharge_summary.pdf
+Medication,Atorvastatin,80 mg Daily,increased · Increased from 20mg,,A4_discharge_summary.pdf
+Medication,Metoprolol succinate,50 mg Daily,new · New,,A4_discharge_summary.pdf
+Medication,Lisinopril,10 mg Daily,continued · Continue prior dose,,A4_discharge_summary.pdf
+Medication,Metformin,500 mg Twice daily,new · New — for T2DM,,A4_discharge_summary.pdf
+Diagnosis,"Non-ST elevation myocardial infarction (NSTEMI), status post percutaneous coronary intervention (PCI) with drug-eluting stent to the left anterior descending artery",discharge,I21.02,,A4_discharge_summary.pdf
+Diagnosis,"Type 2 diabetes mellitus, newly diagnosed",discharge,E11.9,,A4_discharge_summary.pdf
+Diagnosis,"Hyperlipidemia, uncontrolled",discharge,E78.5,,A4_discharge_summary.pdf
+Diagnosis,Hypertension,discharge,I10,,A4_discharge_summary.pdf
+Follow-up,Cardiology follow-up in 1 week for wound check and medication reconciliation,,,,A4_discharge_summary.pdf
+Follow-up,Endocrinology follow-up in 2 weeks for new diabetes diagnosis,,,,A4_discharge_summary.pdf
+Follow-up,Primary care follow-up in 1 week,,,,A4_discharge_summary.pdf
+Follow-up,Cardiac rehabilitation referral placed,,,,A4_discharge_summary.pdf
+Follow-up,"Home glucose monitoring twice daily, diabetes education materials provided",,,,A4_discharge_summary.pdf
+Data quality,date_of_birth,MISSING,Field present on the document but left blank,,A4_discharge_summary.pdf
+Data quality,sex,MISSING,Field present on the document but left blank,,A4_discharge_summary.pdf
+Data quality,allergies,MISSING,Field present on the document but left blank,,A4_discharge_summary.pdf

@@ -1,0 +1,574 @@
+{
+  "mrn": "SYN-100482",
+  "name": "Margaret Ellen Whitfield",
+  "documents": [
+    {
+      "filename": "A1_intake_form.pdf",
+      "extraction": {
+        "document_type": "intake_form",
+        "document_date": "07/22/2026 14:12",
+        "facility": "Riverbend Community Medical Center \u2014 Emergency Department",
+        "authoring_clinician": "",
+        "patient_name": {
+          "value": "Margaret Ellen Whitfield",
+          "status": "extracted",
+          "confidence": 0.95,
+          "source_quote": "Patient Name Margaret Ellen Whitfield"
+        },
+        "date_of_birth": {
+          "value": "03/14/1958",
+          "status": "extracted",
+          "confidence": 0.95,
+          "source_quote": "Date of Birth 03/14/1958"
+        },
+        "mrn": {
+          "value": "SYN-100482",
+          "status": "extracted",
+          "confidence": 0.95,
+          "source_quote": "MRN SYN-100482"
+        },
+        "sex": {
+          "value": "Female",
+          "status": "extracted",
+          "confidence": 0.95,
+          "source_quote": "Sex Female"
+        },
+        "chief_complaint": {
+          "value": "Crushing substernal chest pain radiating to left arm, onset ~45 minutes ago; associated shortness of breath and diaphoresis.",
+          "status": "extracted",
+          "confidence": 0.95,
+          "source_quote": "Chief Complaint Crushing substernal chest pain radiating to left arm, onset ~45 minutes ago; associated shortness of breath and diaphoresis."
+        },
+        "allergies": {
+          "value": "NKDA (no known drug allergies)",
+          "status": "extracted",
+          "confidence": 0.95,
+          "source_quote": "Allergies NKDA (no known drug allergies)"
+        },
+        "vitals": [],
+        "labs": [],
+        "medications": [
+          {
+            "name": "Lisinopril",
+            "dose": "10mg",
+            "frequency": "daily",
+            "change": "continued",
+            "notes": ""
+          },
+          {
+            "name": "Atorvastatin",
+            "dose": "20mg",
+            "frequency": "daily",
+            "change": "continued",
+            "notes": ""
+          }
+        ],
+        "diagnoses": [],
+        "follow_up_actions": [],
+        "narrative_summary": "68-year-old female presenting to ED with crushing substernal chest pain radiating to left arm associated with shortness of breath and diaphoresis, onset approximately 45 minutes ago. Former smoker with 30 pack-year history on Lisinopril and Atorvastatin. Triaged as ESI Level 2 (Emergent) \u2014 acute coronary syndrome is a primary concern.",
+        "data_quality": {
+          "missing_fields": [
+            "Insurance Provider / ID",
+            "Emergency Contact Phone",
+            "authoring_clinician"
+          ],
+          "illegible_fields": [
+            "Emergency Contact Phone"
+          ],
+          "low_confidence_fields": [],
+          "notes": "Insurance card not on person at time of intake per intake notes. Emergency contact phone number illegible on paper form per intake notes. Authoring clinician name not provided on form."
+        }
+      }
+    },
+    {
+      "filename": "A2_physician_note.pdf",
+      "extraction": {
+        "document_type": "physician_note",
+        "document_date": "07/22/2026",
+        "facility": "Riverbend Community Medical Center",
+        "authoring_clinician": "Dr. Anika Fernandes, MD \u2014 Cardiology",
+        "patient_name": {
+          "value": "Margaret Ellen Whitfield",
+          "status": "extracted",
+          "confidence": 0.99,
+          "source_quote": "Patient Name Margaret Ellen Whitfield"
+        },
+        "date_of_birth": {
+          "value": "",
+          "status": "missing",
+          "confidence": 0.0,
+          "source_quote": ""
+        },
+        "mrn": {
+          "value": "SYN-100482",
+          "status": "extracted",
+          "confidence": 0.99,
+          "source_quote": "MRN SYN-100482"
+        },
+        "sex": {
+          "value": "female",
+          "status": "extracted",
+          "confidence": 0.99,
+          "source_quote": "58-year-old female"
+        },
+        "chief_complaint": {
+          "value": "acute-onset substernal chest pressure radiating to the left arm, associated with diaphoresis and dyspnea",
+          "status": "extracted",
+          "confidence": 0.99,
+          "source_quote": "presenting with acute-onset substernal chest pressure radiating to the left arm, associated with diaphoresis and dyspnea"
+        },
+        "allergies": {
+          "value": "",
+          "status": "missing",
+          "confidence": 0.0,
+          "source_quote": ""
+        },
+        "vitals": [
+          {
+            "name": "Blood Pressure",
+            "value": "158/94",
+            "unit": "mmHg",
+            "is_abnormal": true
+          },
+          {
+            "name": "Heart Rate",
+            "value": "104",
+            "unit": "bpm",
+            "is_abnormal": true
+          },
+          {
+            "name": "Respiratory Rate",
+            "value": "22",
+            "unit": "breaths/min",
+            "is_abnormal": true
+          },
+          {
+            "name": "SpO2",
+            "value": "95",
+            "unit": "% RA",
+            "is_abnormal": false
+          },
+          {
+            "name": "Temperature",
+            "value": "98.6",
+            "unit": "\u00b0F",
+            "is_abnormal": false
+          }
+        ],
+        "labs": [
+          {
+            "test_name": "Troponin I (initial)",
+            "value": "2.8",
+            "unit": "ng/mL",
+            "reference_range": "",
+            "flag": "HIGH",
+            "clinical_significance": "Elevated troponin indicates myocardial necrosis consistent with acute myocardial infarction",
+            "confidence": 0.99
+          }
+        ],
+        "medications": [
+          {
+            "name": "Aspirin",
+            "dose": "325mg",
+            "frequency": "loading dose",
+            "change": "new",
+            "notes": "Part of dual antiplatelet therapy for NSTEMI"
+          },
+          {
+            "name": "Ticagrelor",
+            "dose": "",
+            "frequency": "loading dose",
+            "change": "new",
+            "notes": "Part of dual antiplatelet therapy for NSTEMI"
+          },
+          {
+            "name": "Heparin",
+            "dose": "",
+            "frequency": "drip",
+            "change": "new",
+            "notes": "Per ACS protocol"
+          }
+        ],
+        "diagnoses": [
+          {
+            "description": "Non-ST elevation myocardial infarction (NSTEMI)",
+            "category": "admission",
+            "icd10_hint": "I21.02"
+          },
+          {
+            "description": "Hypertension",
+            "category": "history",
+            "icd10_hint": "I10"
+          },
+          {
+            "description": "Hyperlipidemia",
+            "category": "history",
+            "icd10_hint": "E78.5"
+          },
+          {
+            "description": "Unstable angina",
+            "category": "working",
+            "icd10_hint": "I20.0"
+          }
+        ],
+        "follow_up_actions": [
+          "Admit to telemetry / cardiac care unit",
+          "Start dual antiplatelet therapy (aspirin 325mg + ticagrelor loading dose)",
+          "Initiate heparin drip per ACS protocol",
+          "Cardiac catheterization within 24 hours",
+          "Serial troponins q6h, repeat EKG",
+          "Cardiology and dietitian consults"
+        ],
+        "narrative_summary": "58-year-old woman with hypertension and hyperlipidemia presenting with acute substernal chest pain radiating to left arm with elevated troponin (2.8 ng/mL), EKG changes (ST depression V3-V6), and tachycardia\u2014consistent with NSTEMI at intermediate-high risk. Immediate management includes dual antiplatelet therapy, heparin, and cardiac catheterization within 24 hours with serial troponins and telemetry monitoring.",
+        "data_quality": {
+          "missing_fields": [
+            "date_of_birth",
+            "allergies"
+          ],
+          "illegible_fields": [],
+          "low_confidence_fields": [],
+          "notes": "Date of birth and allergy information not documented in this physician progress note. Patient age stated as 58 years old but specific date of birth not provided."
+        }
+      }
+    },
+    {
+      "filename": "A3_lab_report.pdf",
+      "extraction": {
+        "document_type": "lab_report",
+        "document_date": "07/22/2026",
+        "facility": "Riverbend Community Medical Center \u2014 Clinical Laboratory",
+        "authoring_clinician": "Dr. Anika Fernandes, MD",
+        "patient_name": {
+          "value": "Margaret Ellen Whitfield",
+          "status": "extracted",
+          "confidence": 0.95,
+          "source_quote": "Patient Name Margaret Ellen Whitfield"
+        },
+        "date_of_birth": {
+          "value": "",
+          "status": "missing",
+          "confidence": 0.0,
+          "source_quote": ""
+        },
+        "mrn": {
+          "value": "SYN-100482",
+          "status": "extracted",
+          "confidence": 0.95,
+          "source_quote": "MRN SYN-100482"
+        },
+        "sex": {
+          "value": "",
+          "status": "missing",
+          "confidence": 0.0,
+          "source_quote": ""
+        },
+        "chief_complaint": {
+          "value": "",
+          "status": "missing",
+          "confidence": 0.0,
+          "source_quote": ""
+        },
+        "allergies": {
+          "value": "",
+          "status": "missing",
+          "confidence": 0.0,
+          "source_quote": ""
+        },
+        "vitals": [],
+        "labs": [
+          {
+            "test_name": "Troponin I",
+            "value": "2.8",
+            "unit": "ng/mL",
+            "reference_range": "0.00 - 0.04 ng/mL",
+            "flag": "HIGH",
+            "clinical_significance": "Elevated troponin indicates myocardial injury or acute coronary syndrome and warrants urgent cardiac evaluation.",
+            "confidence": 0.95
+          },
+          {
+            "test_name": "CK-MB",
+            "value": "18.4",
+            "unit": "ng/mL",
+            "reference_range": "0.0 - 4.3 ng/mL",
+            "flag": "HIGH",
+            "clinical_significance": "Elevated CK-MB is consistent with acute myocardial infarction and supports urgent cardiology assessment.",
+            "confidence": 0.95
+          },
+          {
+            "test_name": "BNP",
+            "value": "310",
+            "unit": "pg/mL",
+            "reference_range": "< 100 pg/mL",
+            "flag": "HIGH",
+            "clinical_significance": "Elevated BNP suggests heart failure or acute decompensation requiring prompt evaluation.",
+            "confidence": 0.95
+          },
+          {
+            "test_name": "Glucose",
+            "value": "210",
+            "unit": "mg/dL",
+            "reference_range": "70 - 99 mg/dL",
+            "flag": "HIGH",
+            "clinical_significance": "Elevated fasting glucose indicates hyperglycemia, consistent with uncontrolled diabetes or acute stress response.",
+            "confidence": 0.95
+          },
+          {
+            "test_name": "Sodium",
+            "value": "138",
+            "unit": "mmol/L",
+            "reference_range": "136 - 145 mmol/L",
+            "flag": "NORMAL",
+            "clinical_significance": "",
+            "confidence": 0.95
+          },
+          {
+            "test_name": "Potassium",
+            "value": "4.1",
+            "unit": "mmol/L",
+            "reference_range": "3.5 - 5.1 mmol/L",
+            "flag": "NORMAL",
+            "clinical_significance": "",
+            "confidence": 0.95
+          },
+          {
+            "test_name": "Creatinine",
+            "value": "1.3",
+            "unit": "mg/dL",
+            "reference_range": "0.6 - 1.2 mg/dL",
+            "flag": "HIGH",
+            "clinical_significance": "Mildly elevated creatinine suggests reduced renal function, relevant for medication dosing and cardiac risk assessment.",
+            "confidence": 0.95
+          },
+          {
+            "test_name": "Hemoglobin",
+            "value": "10.2",
+            "unit": "g/dL",
+            "reference_range": "12.0 - 15.5 g/dL",
+            "flag": "LOW",
+            "clinical_significance": "Anemia may contribute to reduced oxygen delivery and exacerbate cardiac symptoms.",
+            "confidence": 0.95
+          },
+          {
+            "test_name": "WBC",
+            "value": "11.8",
+            "unit": "K/uL",
+            "reference_range": "4.5 - 11.0 K/uL",
+            "flag": "HIGH",
+            "clinical_significance": "Elevated white blood cell count suggests infection or inflammatory process.",
+            "confidence": 0.95
+          },
+          {
+            "test_name": "Platelets",
+            "value": "245",
+            "unit": "K/uL",
+            "reference_range": "150 - 400 K/uL",
+            "flag": "NORMAL",
+            "clinical_significance": "",
+            "confidence": 0.95
+          },
+          {
+            "test_name": "LDL Cholesterol",
+            "value": "165",
+            "unit": "mg/dL",
+            "reference_range": "< 100 mg/dL",
+            "flag": "HIGH",
+            "clinical_significance": "Elevated LDL cholesterol increases cardiovascular risk and requires intensified lipid-lowering therapy.",
+            "confidence": 0.95
+          },
+          {
+            "test_name": "HDL Cholesterol",
+            "value": "42",
+            "unit": "mg/dL",
+            "reference_range": "> 40 mg/dL",
+            "flag": "NORMAL",
+            "clinical_significance": "",
+            "confidence": 0.95
+          },
+          {
+            "test_name": "Triglycerides",
+            "value": "190",
+            "unit": "mg/dL",
+            "reference_range": "< 150 mg/dL",
+            "flag": "HIGH",
+            "clinical_significance": "Elevated triglycerides contribute to atherosclerotic risk and may indicate metabolic dysfunction.",
+            "confidence": 0.95
+          }
+        ],
+        "medications": [],
+        "diagnoses": [],
+        "follow_up_actions": [],
+        "narrative_summary": "Margaret Ellen Whitfield, MRN SYN-100482, presents with a cardiac panel revealing markedly elevated troponin I (2.8 ng/mL) and CK-MB (18.4 ng/mL), consistent with acute myocardial injury. BNP is also elevated at 310 pg/mL. Basic metabolic panel shows hyperglycemia (210 mg/dL), mildly elevated creatinine (1.3 mg/dL), and anemia (hemoglobin 10.2 g/dL). Lipid panel from 06/02/2026 demonstrates dyslipidemia with elevated LDL (165 mg/dL) and triglycerides (190 mg/dL). WBC is mildly elevated at 11.8 K/uL. Urgent cardiology evaluation and hospital admission are warranted given the acute cardiac biomarker elevations.",
+        "data_quality": {
+          "missing_fields": [
+            "date_of_birth",
+            "sex",
+            "chief_complaint",
+            "allergies"
+          ],
+          "illegible_fields": [],
+          "low_confidence_fields": [],
+          "notes": "Document is a laboratory report with no demographic information beyond patient name and MRN. Lipid panel is from a prior visit (06/02/2026), not the current collection date (07/22/2026). No vital signs, medications, diagnoses, or follow-up actions documented on this report."
+        }
+      }
+    },
+    {
+      "filename": "A4_discharge_summary.pdf",
+      "extraction": {
+        "document_type": "discharge_summary",
+        "document_date": "07/26/2026",
+        "facility": "Riverbend Community Medical Center \u2014 Cardiac Care Unit",
+        "authoring_clinician": "Dr. Anika Fernandes, MD \u2014 Cardiology",
+        "patient_name": {
+          "value": "Margaret Ellen Whitfield",
+          "status": "extracted",
+          "confidence": 0.95,
+          "source_quote": "Patient Name Margaret Ellen Whitfield"
+        },
+        "date_of_birth": {
+          "value": "",
+          "status": "missing",
+          "confidence": 0.0,
+          "source_quote": ""
+        },
+        "mrn": {
+          "value": "SYN-100482",
+          "status": "extracted",
+          "confidence": 0.95,
+          "source_quote": "MRN SYN-100482"
+        },
+        "sex": {
+          "value": "",
+          "status": "missing",
+          "confidence": 0.0,
+          "source_quote": ""
+        },
+        "chief_complaint": {
+          "value": "acute substernal chest pain",
+          "status": "extracted",
+          "confidence": 0.95,
+          "source_quote": "Ms. Whitfield presented to the Emergency Department with acute substernal chest pain"
+        },
+        "allergies": {
+          "value": "",
+          "status": "missing",
+          "confidence": 0.0,
+          "source_quote": ""
+        },
+        "vitals": [],
+        "labs": [
+          {
+            "test_name": "Fasting glucose",
+            "value": "210",
+            "unit": "mg/dL",
+            "reference_range": "",
+            "flag": "HIGH",
+            "clinical_significance": "Elevated fasting glucose consistent with newly diagnosed type 2 diabetes mellitus",
+            "confidence": 0.95
+          },
+          {
+            "test_name": "HbA1c",
+            "value": "7.8",
+            "unit": "%",
+            "reference_range": "",
+            "flag": "HIGH",
+            "clinical_significance": "Elevated HbA1c confirms new diagnosis of type 2 diabetes",
+            "confidence": 0.95
+          },
+          {
+            "test_name": "LDL",
+            "value": "165",
+            "unit": "mg/dL",
+            "reference_range": "",
+            "flag": "HIGH",
+            "clinical_significance": "Elevated LDL cholesterol in setting of acute myocardial infarction; atorvastatin dose increased",
+            "confidence": 0.95
+          }
+        ],
+        "medications": [
+          {
+            "name": "Aspirin",
+            "dose": "81 mg",
+            "frequency": "Daily",
+            "change": "new",
+            "notes": "Indefinite"
+          },
+          {
+            "name": "Ticagrelor",
+            "dose": "90 mg",
+            "frequency": "Twice daily",
+            "change": "new",
+            "notes": "Continue 12 months post-PCI"
+          },
+          {
+            "name": "Atorvastatin",
+            "dose": "80 mg",
+            "frequency": "Daily",
+            "change": "increased",
+            "notes": "Increased from 20mg"
+          },
+          {
+            "name": "Metoprolol succinate",
+            "dose": "50 mg",
+            "frequency": "Daily",
+            "change": "new",
+            "notes": "New"
+          },
+          {
+            "name": "Lisinopril",
+            "dose": "10 mg",
+            "frequency": "Daily",
+            "change": "continued",
+            "notes": "Continue prior dose"
+          },
+          {
+            "name": "Metformin",
+            "dose": "500 mg",
+            "frequency": "Twice daily",
+            "change": "new",
+            "notes": "New \u2014 for T2DM"
+          }
+        ],
+        "diagnoses": [
+          {
+            "description": "Non-ST elevation myocardial infarction (NSTEMI), status post percutaneous coronary intervention (PCI) with drug-eluting stent to the left anterior descending artery",
+            "category": "discharge",
+            "icd10_hint": "I21.02"
+          },
+          {
+            "description": "Type 2 diabetes mellitus, newly diagnosed",
+            "category": "discharge",
+            "icd10_hint": "E11.9"
+          },
+          {
+            "description": "Hyperlipidemia, uncontrolled",
+            "category": "discharge",
+            "icd10_hint": "E78.5"
+          },
+          {
+            "description": "Hypertension",
+            "category": "discharge",
+            "icd10_hint": "I10"
+          }
+        ],
+        "follow_up_actions": [
+          "Cardiology follow-up in 1 week for wound check and medication reconciliation",
+          "Endocrinology follow-up in 2 weeks for new diabetes diagnosis",
+          "Primary care follow-up in 1 week",
+          "Cardiac rehabilitation referral placed",
+          "Home glucose monitoring twice daily, diabetes education materials provided"
+        ],
+        "narrative_summary": "Margaret Ellen Whitfield, a patient with newly diagnosed type 2 diabetes and uncontrolled hyperlipidemia, was admitted with acute NSTEMI and successfully treated with PCI and drug-eluting stent to the left anterior descending artery on hospital day 2. She was discharged on dual antiplatelet therapy, increased statin therapy, new beta-blocker and ACE inhibitor, and metformin; close cardiology and endocrinology follow-up is arranged.",
+        "data_quality": {
+          "missing_fields": [
+            "date_of_birth",
+            "sex",
+            "allergies"
+          ],
+          "illegible_fields": [],
+          "low_confidence_fields": [],
+          "notes": "Document is a discharge summary with complete medication and diagnostic information. Date of birth and sex are not provided in the document. Allergies field not documented. Vital signs not recorded in discharge summary; elevated cardiac biomarkers are mentioned narratively but specific values not quantified."
+        }
+      }
+    }
+  ]
+}

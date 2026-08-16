@@ -1,0 +1,26 @@
+# Secrets — must never enter the build context
+.env
+.env.*
+!.env.example
+
+# Local virtualenv (406 MB)
+.venv/
+venv/
+
+# Generated test artefacts (44 MB) — rebuilt in-container or mounted
+testset/
+
+# Results are outputs, not inputs
+eval_results.json
+eval_recalibrated.json
+eval_final.json
+stress_results.json
+results/
+
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
+.git/
+.gitignore
+*.log

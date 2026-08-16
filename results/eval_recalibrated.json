@@ -1,0 +1,114 @@
+[
+  {
+    "mode": "cascade",
+    "n": 6,
+    "failures": 0,
+    "elapsed_s": 136.81728172302246,
+    "total_cost": 0.2550765,
+    "cost_per_doc": 0.042512749999999995,
+    "escalation_rate": 0.5,
+    "verify_rate": 1.0,
+    "complaint_recall": 0.8777777777777778,
+    "symptom_recall": 0.3715966602507203,
+    "treatment_recall": 0.34482361532412087,
+    "test_recall": 0.5236862901898064,
+    "per_doc": [
+      {
+        "id": "155216",
+        "failed": false,
+        "tier": "claude-haiku-4-5",
+        "escalated": false,
+        "reasons": [],
+        "cost": 0.012887,
+        "baseline_cost": 0.064435,
+        "verify_rate": 1.0,
+        "verify_checks": 2,
+        "complaint_recall": 0.4666666666666667,
+        "symptom_recall": 0.24242424242424243,
+        "treatment_recall": 0.27906976744186046,
+        "test_recall": NaN
+      },
+      {
+        "id": "133948",
+        "failed": false,
+        "tier": "claude-haiku-4-5",
+        "escalated": false,
+        "reasons": [],
+        "cost": 0.00943,
+        "baseline_cost": 0.04715,
+        "verify_rate": 1.0,
+        "verify_checks": 3,
+        "complaint_recall": 1.0,
+        "symptom_recall": 0.11538461538461539,
+        "treatment_recall": NaN,
+        "test_recall": 0.12195121951219512
+      },
+      {
+        "id": "80176",
+        "failed": false,
+        "tier": "claude-opus-5",
+        "escalated": true,
+        "reasons": [
+          "Field confidence below 70% on evidence that is present in the document: date_of_birth"
+        ],
+        "cost": 0.0527745,
+        "baseline_cost": 0.0450765,
+        "verify_rate": 1.0,
+        "verify_checks": 3,
+        "complaint_recall": 1.0,
+        "symptom_recall": 0.7777777777777778,
+        "treatment_recall": 0.34782608695652173,
+        "test_recall": 0.8235294117647058
+      },
+      {
+        "id": "72232",
+        "failed": false,
+        "tier": "claude-opus-5",
+        "escalated": true,
+        "reasons": [
+          "Field confidence below 70% on evidence that is present in the document: date_of_birth"
+        ],
+        "cost": 0.1062415,
+        "baseline_cost": 0.0928865,
+        "verify_rate": 1.0,
+        "verify_checks": 3,
+        "complaint_recall": 1.0,
+        "symptom_recall": 0.3870967741935484,
+        "treatment_recall": 0.3333333333333333,
+        "test_recall": 0.25
+      },
+      {
+        "id": "31864",
+        "failed": false,
+        "tier": "claude-opus-5",
+        "escalated": true,
+        "reasons": [
+          "Field confidence below 70% on evidence that is present in the document: date_of_birth"
+        ],
+        "cost": 0.0643255,
+        "baseline_cost": 0.0567415,
+        "verify_rate": 1.0,
+        "verify_checks": 3,
+        "complaint_recall": 0.8,
+        "symptom_recall": 0.5,
+        "treatment_recall": 0.3888888888888889,
+        "test_recall": 0.8
+      },
+      {
+        "id": "149866",
+        "failed": false,
+        "tier": "claude-haiku-4-5",
+        "escalated": false,
+        "reasons": [],
+        "cost": 0.009418,
+        "baseline_cost": 0.04709,
+        "verify_rate": 1.0,
+        "verify_checks": 3,
+        "complaint_recall": 1.0,
+        "symptom_recall": 0.20689655172413793,
+        "treatment_recall": 0.375,
+        "test_recall": 0.6229508196721312
+      }
+    ]
+  }
+]

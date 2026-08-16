@@ -1,0 +1,110 @@
+[
+  {
+    "mode": "cascade",
+    "n": 6,
+    "failures": 0,
+    "elapsed_s": 85.59278011322021,
+    "total_cost": 0.12049349999999999,
+    "cost_per_doc": 0.02008225,
+    "escalation_rate": 0.16666666666666666,
+    "verify_rate": 1.0,
+    "complaint_recall": 0.9111111111111111,
+    "symptom_recall": 0.35287456435954767,
+    "treatment_recall": 0.3040497054905548,
+    "test_recall": 0.3608040966619888,
+    "per_doc": [
+      {
+        "id": "155216",
+        "failed": false,
+        "tier": "claude-haiku-4-5",
+        "escalated": false,
+        "reasons": [],
+        "cost": 0.013437,
+        "baseline_cost": 0.067185,
+        "verify_rate": 1.0,
+        "verify_checks": 2,
+        "complaint_recall": 0.4666666666666667,
+        "symptom_recall": 0.5151515151515151,
+        "treatment_recall": 0.3488372093023256,
+        "test_recall": NaN
+      },
+      {
+        "id": "133948",
+        "failed": false,
+        "tier": "claude-opus-5",
+        "escalated": true,
+        "reasons": [
+          "Critical lab value present (plasma cortisol level (48-hour low-dose dexamethasone suppression test)) \u2014 re-reading on the strong tier because the stakes are high"
+        ],
+        "cost": 0.0694765,
+        "baseline_cost": 0.0601315,
+        "verify_rate": 1.0,
+        "verify_checks": 3,
+        "complaint_recall": 1.0,
+        "symptom_recall": 0.21153846153846154,
+        "treatment_recall": NaN,
+        "test_recall": 0.1951219512195122
+      },
+      {
+        "id": "80176",
+        "failed": false,
+        "tier": "claude-haiku-4-5",
+        "escalated": false,
+        "reasons": [],
+        "cost": 0.007333,
+        "baseline_cost": 0.036665,
+        "verify_rate": 1.0,
+        "verify_checks": 3,
+        "complaint_recall": 1.0,
+        "symptom_recall": 0.7777777777777778,
+        "treatment_recall": 0.30434782608695654,
+        "test_recall": 0.6470588235294118
+      },
+      {
+        "id": "72232",
+        "failed": false,
+        "tier": "claude-haiku-4-5",
+        "escalated": false,
+        "reasons": [],
+        "cost": 0.01326,
+        "baseline_cost": 0.0663,
+        "verify_rate": 1.0,
+        "verify_checks": 2,
+        "complaint_recall": 1.0,
+        "symptom_recall": 0.22580645161290322,
+        "treatment_recall": 0.21428571428571427,
+        "test_recall": 0.1388888888888889
+      },
+      {
+        "id": "31864",
+        "failed": false,
+        "tier": "claude-haiku-4-5",
+        "escalated": false,
+        "reasons": [],
+        "cost": 0.007354,
+        "baseline_cost": 0.03677,
+        "verify_rate": 1.0,
+        "verify_checks": 2,
+        "complaint_recall": 1.0,
+        "symptom_recall": 0.1111111111111111,
+        "treatment_recall": 0.2777777777777778,
+        "test_recall": 0.2
+      },
+      {
+        "id": "149866",
+        "failed": false,
+        "tier": "claude-haiku-4-5",
+        "escalated": false,
+        "reasons": [],
+        "cost": 0.009633,
+        "baseline_cost": 0.048165,
+        "verify_rate": 1.0,
+        "verify_checks": 3,
+        "complaint_recall": 1.0,
+        "symptom_recall": 0.27586206896551724,
+        "treatment_recall": 0.375,
+        "test_recall": 0.6229508196721312
+      }
+    ]
+  }
+]

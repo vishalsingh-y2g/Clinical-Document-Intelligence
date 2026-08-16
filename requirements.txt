@@ -1,0 +1,9 @@
+anthropic==0.122.0
+numpy==2.5.2
+pandas==3.0.5
+pillow==12.3.0
+pydantic==2.13.4
+pypdf==6.16.1
+python-pptx==1.0.2
+reportlab==5.0.0
+streamlit==1.61.1

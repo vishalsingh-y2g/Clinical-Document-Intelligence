@@ -1,0 +1,240 @@
+{
+  "summary": [
+    {
+      "tier": "T0_clean",
+      "n": 3,
+      "escalation_rate": 0.0,
+      "cost_per_doc": 0.011229000000000001,
+      "name_accuracy": 1.0,
+      "mrn_accuracy": 1.0,
+      "verify_rate": 1.0
+    },
+    {
+      "tier": "T1_scan",
+      "n": 3,
+      "escalation_rate": 1.0,
+      "cost_per_doc": 0.06088749999999999,
+      "name_accuracy": 1.0,
+      "mrn_accuracy": 1.0,
+      "verify_rate": 1.0
+    },
+    {
+      "tier": "T2_poor",
+      "n": 3,
+      "escalation_rate": 1.0,
+      "cost_per_doc": 0.0720875,
+      "name_accuracy": 0.0,
+      "mrn_accuracy": 0.6666666666666666,
+      "verify_rate": 1.0
+    },
+    {
+      "tier": "T3_fax",
+      "n": 3,
+      "escalation_rate": 1.0,
+      "cost_per_doc": 0.06420916666666666,
+      "name_accuracy": 1.0,
+      "mrn_accuracy": 1.0,
+      "verify_rate": 1.0
+    }
+  ],
+  "rows": [
+    {
+      "tier": "T0_clean",
+      "stem": "SYN-257659_1_intake",
+      "failed": false,
+      "tier_used": "claude-haiku-4-5",
+      "escalated": false,
+      "reasons": [],
+      "review_only": [],
+      "cost": 0.013479,
+      "verify_rate": 1.0,
+      "text_layer": true,
+      "name_ok": true,
+      "mrn_ok": true,
+      "secs": 11.988585948944092
+    },
+    {
+      "tier": "T0_clean",
+      "stem": "SYN-257659_2_note",
+      "failed": false,
+      "tier_used": "claude-haiku-4-5",
+      "escalated": false,
+      "reasons": [],
+      "review_only": [],
+      "cost": 0.010229,
+      "verify_rate": 1.0,
+      "text_layer": true,
+      "name_ok": true,
+      "mrn_ok": true,
+      "secs": 6.74407696723938
+    },
+    {
+      "tier": "T0_clean",
+      "stem": "SYN-257659_3_consult",
+      "failed": false,
+      "tier_used": "claude-haiku-4-5",
+      "escalated": false,
+      "reasons": [],
+      "review_only": [],
+      "cost": 0.009979,
+      "verify_rate": 1.0,
+      "text_layer": true,
+      "name_ok": true,
+      "mrn_ok": true,
+      "secs": 7.898130893707275
+    },
+    {
+      "tier": "T1_scan",
+      "stem": "SYN-257659_1_intake",
+      "failed": false,
+      "tier_used": "claude-opus-5",
+      "escalated": true,
+      "reasons": [
+        "No text layer to verify citations against (scanned or photographed page)"
+      ],
+      "review_only": [],
+      "cost": 0.0845155,
+      "verify_rate": 1.0,
+      "text_layer": false,
+      "name_ok": true,
+      "mrn_ok": true,
+      "secs": 34.89278197288513
+    },
+    {
+      "tier": "T1_scan",
+      "stem": "SYN-257659_2_note",
+      "failed": false,
+      "tier_used": "claude-opus-5",
+      "escalated": true,
+      "reasons": [
+        "No text layer to verify citations against (scanned or photographed page)"
+      ],
+      "review_only": [],
+      "cost": 0.050185499999999994,
+      "verify_rate": 1.0,
+      "text_layer": false,
+      "name_ok": true,
+      "mrn_ok": true,
+      "secs": 20.98895287513733
+    },
+    {
+      "tier": "T1_scan",
+      "stem": "SYN-257659_3_consult",
+      "failed": false,
+      "tier_used": "claude-opus-5",
+      "escalated": true,
+      "reasons": [
+        "No text layer to verify citations against (scanned or photographed page)"
+      ],
+      "review_only": [],
+      "cost": 0.0479615,
+      "verify_rate": 1.0,
+      "text_layer": false,
+      "name_ok": true,
+      "mrn_ok": true,
+      "secs": 21.663203716278076
+    },
+    {
+      "tier": "T2_poor",
+      "stem": "SYN-257659_1_intake",
+      "failed": false,
+      "tier_used": "claude-opus-5",
+      "escalated": true,
+      "reasons": [
+        "No text layer to verify citations against (scanned or photographed page)"
+      ],
+      "review_only": [],
+      "cost": 0.10127549999999999,
+      "verify_rate": 1.0,
+      "text_layer": false,
+      "name_ok": false,
+      "mrn_ok": false,
+      "secs": 43.14838194847107
+    },
+    {
+      "tier": "T2_poor",
+      "stem": "SYN-257659_2_note",
+      "failed": false,
+      "tier_used": "claude-opus-5",
+      "escalated": true,
+      "reasons": [
+        "No text layer to verify citations against (scanned or photographed page)"
+      ],
+      "review_only": [],
+      "cost": 0.0585255,
+      "verify_rate": 1.0,
+      "text_layer": false,
+      "name_ok": false,
+      "mrn_ok": true,
+      "secs": 27.242086172103882
+    },
+    {
+      "tier": "T2_poor",
+      "stem": "SYN-257659_3_consult",
+      "failed": false,
+      "tier_used": "claude-opus-5",
+      "escalated": true,
+      "reasons": [
+        "No text layer to verify citations against (scanned or photographed page)"
+      ],
+      "review_only": [],
+      "cost": 0.0564615,
+      "verify_rate": 1.0,
+      "text_layer": false,
+      "name_ok": false,
+      "mrn_ok": true,
+      "secs": 24.678656101226807
+    },
+    {
+      "tier": "T3_fax",
+      "stem": "SYN-257659_1_intake",
+      "failed": false,
+      "tier_used": "claude-opus-5",
+      "escalated": true,
+      "reasons": [
+        "No text layer to verify citations against (scanned or photographed page)"
+      ],
+      "review_only": [],
+      "cost": 0.09307549999999999,
+      "verify_rate": 1.0,
+      "text_layer": false,
+      "name_ok": true,
+      "mrn_ok": true,
+      "secs": 38.898224115371704
+    },
+    {
+      "tier": "T3_fax",
+      "stem": "SYN-257659_2_note",
+      "failed": false,
+      "tier_used": "claude-opus-5",
+      "escalated": true,
+      "reasons": [
+        "No text layer to verify citations against (scanned or photographed page)"
+      ],
+      "review_only": [],
+      "cost": 0.0459705,
+      "verify_rate": 1.0,
+      "text_layer": false,
+      "name_ok": true,
+      "mrn_ok": true,
+      "secs": 18.636709928512573
+    },
+    {
+      "tier": "T3_fax",
+      "stem": "SYN-257659_3_consult",
+      "failed": false,
+      "tier_used": "claude-opus-5",
+      "escalated": true,
+      "reasons": [
+        "No text layer to verify citations against (scanned or photographed page)"
+      ],
+      "review_only": [],
+      "cost": 0.053581500000000004,
+      "verify_rate": 1.0,
+      "text_layer": false,
+      "name_ok": true,
+      "mrn_ok": true,
+      "secs": 22.626356840133667
+    }
+  ]
+}

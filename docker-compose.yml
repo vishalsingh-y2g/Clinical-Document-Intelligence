@@ -1,0 +1,46 @@
+# Clinical Document Intelligence Hub
+#
+#   docker compose up --build          # the Streamlit app on :8501
+#   docker compose run --rm tools .venv-less CLI, e.g.:
+#       docker compose run --rm tools python build_testset.py --patients 6
+#       docker compose run --rm tools python evaluate.py --n 20
+#       docker compose run --rm tools python stress_test.py --docs 8
+#
+# Both services share one image and one .env. testset/ and results/ are bind
+# mounts so anything generated in a container survives it — the test set costs
+# a few minutes to rebuild and the eval JSON is evidence you want to keep.
+
+services:
+  app:
+    build: .
+    image: clinical-hub:latest
+    container_name: clinical-hub
+    ports:
+      - "8501:8501"
+    env_file:
+      - .env
+    volumes:
+      - ./testset:/app/testset
+      - ./results:/app/results
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "curl", "-fsS", "http://localhost:8501/_stcore/health"]
+      interval: 30s
+      timeout: 5s
+      start_period: 20s
+      retries: 3
+
+  # Same image, no server. Overrides the entrypoint so you can run the
+  # evaluation harnesses without a second Dockerfile.
+  tools:
+    build: .
+    image: clinical-hub:latest
+    env_file:
+      - .env
+    volumes:
+      - ./testset:/app/testset
+      - ./results:/app/results
+      - ./corpus:/app/corpus
+    entrypoint: []
+    command: ["python", "--version"]
+    profiles: ["tools"]
